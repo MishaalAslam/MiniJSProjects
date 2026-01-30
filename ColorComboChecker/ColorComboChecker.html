@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorChange</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="cont">
+        <h1>ComboChecker</h1>
+        <p style="margin: 0px;">This is your space to check color combo's that suits your skin tone</p>
+        <span>Change background to match your skin tone <input type="color" name="bgcolor" id="bg" value="#FEEAD7"></span>
+        <div class="div" id="maindiv" style="background-color: #FEE3D4;">
+            <div id="div1" class="cdiv" style="background-color: #ebadad;"></div>
+            <div id="div2" class="cdiv" style="background-color: #796363;"></div>
+        </div>
+
+        <div class="clr">
+            <input type="color" name="clr1" id="clr1" class="clr" value="#ebadad">
+            <input type="color" name="clr2" id="clr2" class="clr" value="#796363">
+        </div>
+        <button class="res" id="res">Check</button>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded',function(){
+            document.querySelector('button').onclick = function(){
+                document.getElementById('maindiv').style.backgroundColor = document.querySelector('#bg').value;
+                document.getElementById('div1').style.backgroundColor = document.querySelector('#clr1').value;
+                document.getElementById('div2').style.backgroundColor = document.querySelector('#clr2').value;
+            }
+        });
+    </script>
+    
+</body>
+</html>
