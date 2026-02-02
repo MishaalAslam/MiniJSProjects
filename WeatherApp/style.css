@@ -1,0 +1,20 @@
+body{
+    background-color: #ffffff;
+}
+
+.parent {
+  text-align: center; /* centers inline or inline-block children */
+}
+
+.main {
+  display: inline-block; /* shrink to content */
+  border: 2px solid #344146;
+  border-radius: 15px;
+  padding: 50px 35px;
+  margin: 80px 10px;
+  background-color: rgba(255, 162, 57, 0.756);
+}
+
+#red{
+    color: rgb(204, 21, 21);
+}
