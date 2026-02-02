@@ -1,5 +1,5 @@
 
-window.onload = function(){
+window.addEventListener('DOMContentLoaded',  function(){
     if (!navigator.geolocation) {
         console.log("Geolocation is not supported by this browser");
         return;
@@ -15,7 +15,7 @@ window.onload = function(){
         (error) => {
             console.error("Location error:", error.message);
         });
-};
+});
 
 
 async function getWeather(lat, lon)
